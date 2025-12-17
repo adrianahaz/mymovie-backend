@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+pandas
+scikit-learn
+sqlalchemy
+pymysql
+python-jose
+bcrypt==4.3.0
+python-dotenv
